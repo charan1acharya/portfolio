@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1984 >>
+stream
+BT
+/F1 24 Tf 72 748 Td (Charan K B) Tj -72 -748 Td
+/F1 14 Tf 72 724 Td (Java Full Stack Developer) Tj -72 -724 Td
+/F1 10 Tf 72 704 Td (Email: charuc454@gmail.com | Phone: +91 7676926212 | Location: Karnataka, India) Tj -72 -704 Td
+/F1 14 Tf 72 668 Td (Profile) Tj -72 -668 Td
+/F1 10 Tf 72 650 Td (Computer Science Engineering student and Java Full Stack Developer trainee focused on building) Tj -72 -650 Td
+/F1 10 Tf 72 636 Td (clean, scalable full-stack applications with Java, Spring Boot, React.js, REST APIs, and SQL.) Tj -72 -636 Td
+/F1 14 Tf 72 600 Td (Technical Skills) Tj -72 -600 Td
+/F1 10 Tf 72 582 Td (Java, Python, JavaScript, SQL, HTML5, CSS3, React.js, JDBC, Hibernate, Servlets,) Tj -72 -582 Td
+/F1 10 Tf 72 568 Td (Spring Core, Spring MVC, Spring Boot, REST API, MySQL, Oracle SQL, Git, VS Code, Eclipse.) Tj -72 -568 Td
+/F1 14 Tf 72 532 Td (Projects) Tj -72 -532 Td
+/F1 10 Tf 72 514 Td (Gym Management System - React frontend for member registration, plan tracking, and workout assignment.) Tj -72 -514 Td
+/F1 10 Tf 72 500 Td (Task Manager Application - React task workflow with local storage and completion tracking.) Tj -72 -500 Td
+/F1 10 Tf 72 486 Td (Anti Procrastination Coach - Python desktop productivity app using PyQt5, OpenCV, and voice alerts.) Tj -72 -486 Td
+/F1 10 Tf 72 472 Td (Chess Game - Python/Pygame chess board with rule logic and move validation.) Tj -72 -472 Td
+/F1 14 Tf 72 436 Td (Experience) Tj -72 -436 Td
+/F1 10 Tf 72 418 Td (JSpiders Rajajinagar, Bangalore - Java Full Stack Developer Trainee) Tj -72 -418 Td
+/F1 10 Tf 72 404 Td (Hands-on training in Core Java, Spring Framework, REST API development, SQL, and React.js.) Tj -72 -404 Td
+/F1 14 Tf 72 368 Td (Education) Tj -72 -368 Td
+/F1 10 Tf 72 350 Td (Bachelor of Engineering - Computer Science, Government Engineering College, Chamarajanagar, 2023-2026) Tj -72 -350 Td
+/F1 10 Tf 72 336 Td (Diploma in Mechanical Engineering, Government Polytechnic, Belur, 2020-2023) Tj -72 -336 Td
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2347
+%%EOF
